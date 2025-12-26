@@ -23,7 +23,7 @@ The Resume Screening and Scoring System is a machine learning based application 
 - Pickle
 
 ## Project Structure
-
+```
 ressc/
 │
 ├── app.py
@@ -34,7 +34,7 @@ ressc/
 ├── static/
 ├── uploads/
 └── README.md
-
+```
 ## Working of the System
 
 1. The user uploads a resume
